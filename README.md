@@ -11,7 +11,7 @@ layer and deployment, with a focus on reliability, maintainability and testabili
 
 ### Current work
 
-**VennyV** (private): an end-to-end web platform for an online gaming community,
+**Venny Community** (private): an end-to-end web platform for an online gaming community,
 built and operated by me. Next.js and React on the frontend; NestJS, Prisma,
 MariaDB and Redis on the backend; deployed on Ubuntu behind Nginx and Cloudflare.
 
