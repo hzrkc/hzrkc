@@ -1,4 +1,4 @@
-## Hazar Koç
+## Hazar Koc
 
 **Backend & Platform Engineer** · Turkey  
 [hazarkoc.com](https://hazarkoc.com) · [arweus.com](https://arweus.com) · [LinkedIn](https://linkedin.com/in/hazarkoc) · [hazarweus@gmail.com](mailto:hazarweus@gmail.com)
@@ -9,7 +9,7 @@ I design, build and operate production systems end to end across distributed bac
 
 | Identity | Site | Focus |
 | --- | --- | --- |
-| **Hazar Koç** | **[hazarkoc.com](https://hazarkoc.com)** | Official engineering portfolio: production experience, architecture diagrams, technical skills matrix and direct contact |
+| **Hazar Koc** | **[hazarkoc.com](https://hazarkoc.com)** | Official engineering portfolio: production experience, architecture diagrams, technical skills matrix and direct contact |
 | **Arweus** | **[arweus.com](https://arweus.com)** | Studio & online side: real-time `three.js` architecture models, 316-route CI authorization replay, matchmaking simulation and security disclosure log |
 
 ### Experience & Education
